@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Dashboard</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="top">
+
+            <h1>
+                <i class="fa-brands fa-github"></i>
+                GitHub Dashboard
+            </h1>
+
+            <p>
+                Search any GitHub profile and explore repositories,
+                followers and following.
+            </p>
+
+            <div class="search-box">
+
+                <input type="text" id="inp" placeholder="Enter GitHub Username">
+
+                <button id="btn">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    Search
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Profile Card (Created by JavaScript) -->
+        <div id="profile-container"></div>
+
+        <!-- Followers / Following / Repositories -->
+        <div id="list-container"></div>
+
+    </div>
+
+    <script src="code.js"></script>
+
+</body>
+
+</html>
